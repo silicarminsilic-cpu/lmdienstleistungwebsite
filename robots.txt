@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /senden.php
 
-Sitemap: https://www.lm-dienstleistungen.at/sitemap.xml
+Sitemap: https://lm-dienstleistungen.at/sitemap.xml
